@@ -1,0 +1,7 @@
+{
+  "name": "A.Tec Service Manager",
+  "description": "A complete management system for smartphone and electronics repair technicians, featuring service checklists, photo documentation, client management, and financial reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
